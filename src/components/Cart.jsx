@@ -15,7 +15,7 @@ const Cart = () => {
  
 const makePayment = async () => {
 
-  const stripe = await loadStripe('pk_test_51R9MOyE8zZBhB3txRGFFI5oUbGO1tpV9gDRJMcCzxImPZ1A0qsOr0zJEMQtw2IWQ9JmhjjC3iXXosAwb64iSjIEh00rQ7jHhCL',{locale: '/en' });
+  const stripe = await loadStripe(process.env.REACT_APP_STRIPE_PUBLISHABLE_KEY);
   
   try {
     const body = {
