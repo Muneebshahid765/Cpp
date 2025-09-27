@@ -1,6 +1,6 @@
 const express = require('express')
 const paymentRouter = express.Router();
-const stripe = require('stripe')('sk_test_51R9MOyE8zZBhB3txQYjGXMNc2PuCfRhPmoL7wBcF4D7928wuyShisfnXQtvS8igqeo3G04gf6guoBvFmHb30CB1x00ZiPfGLZI') 
+const stripe = require('stripe')(process.env.STRIPE_SECRET_KEY);
 paymentRouter.post('/stripe-check', async (req, res) => {
     const { product } = req.body;  // Now matches what frontend sends
     
