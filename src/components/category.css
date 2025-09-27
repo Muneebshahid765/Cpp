@@ -1,0 +1,146 @@
+/* General Body and Resets (you might already have this) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa; /* A very light grey for the background */
+    color: #333;
+}
+
+/* Main Container for the categories page */
+.category-container {
+    /* max-width: 1100px; */
+    margin: 40px auto; /* Add space from the top and center it */
+    padding: 0 5px;
+}
+
+/* Page Header Styles */
+.page-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.page-header h1 {
+    font-size: 2.5rem;
+    color: #2c3e50; /* Match navbar dark blue */
+    margin-bottom: 10px;
+}
+
+
+
+/* Category Section Styling (e.g., Electronics, Fashion) */
+.category-section {
+    margin-bottom: 50px;
+}
+
+.category-section h2 {
+    font-size: 1.8rem;
+    color: #34495e;
+    border-bottom: 3px solid #3498db; /* A nice highlight color */
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    display: inline-block; /* Make the border only as long as the text */
+}
+
+
+
+/* --- The Magic Part: The Responsive Grid --- */
+.category-grid {
+    display: grid;
+    /* 
+       This creates a responsive grid without media queries.
+       - auto-fill: Creates as many columns as will fit.
+       - minmax(220px, 1fr): Each column will be at least 220px wide, 
+         and will grow to share extra space (1fr).
+    */
+    grid-template-columns: repeat(auto-fill, minmax(180px, 0fr));
+    gap: 13px; /* The space between the cards */
+}
+
+/* Category Card Styling */
+.category-card {
+        height: 60px;
+    margin-top: 20px;
+    width: 175px;
+    background-color:#dfdee9d1;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  
+    text-align: center;
+    border:none;
+    text-decoration: none; /* Remove underline from the link */
+    color: #333;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth hover effect */
+    
+    cursor: pointer;
+}
+
+.category-card:hover {
+    transform: translateY(-8px); /* Lifts the card up on hover */
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.12); /* A more pronounced shadow on hover */
+    background-color:#bab7d8d1;
+}
+
+.category-card.active {
+    background: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+.category-card {
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.item-count {
+    font-size: 0.8em;
+    opacity: 0.8;
+    display: block;
+    
+}
+
+.filter-status {
+    text-align: center;
+    background: #f8f9fa;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filter-status p {
+    margin: 0;
+    color: #666;
+}
+
+.clear-filters-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background-color 0.3s ease;
+}
+
+.clear-filters-btn:hover {
+    background: #c82333;
+}
+
+.category-card h3 {
+    text-align: center;
+    font-size: 1rem;
+    margin:0px auto;
+    color: #2c3e50;
+}
+

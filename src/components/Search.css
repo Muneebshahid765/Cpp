@@ -1,0 +1,171 @@
+/* src/components/Search.css */
+
+/* Search wrapper needs position relative */
+.search-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    z-index: 1001;
+}
+
+/* Search container */
+.search-container {
+    display: flex;
+    width: 100%;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    overflow: hidden;
+    background: white;
+    position: relative; /* Add this to contain the dropdown */
+}
+
+.search-container input {
+    flex: 1;
+    border: none;
+    padding: 8px 15px;
+    font-size: 0.9rem;
+    outline: none;
+}
+
+.search-container input::placeholder {
+    color: #ccc;
+}
+
+.search-container button {
+    border: none;
+   
+    color: white;
+    padding: 0 12px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.search-container button:hover {
+    background-color: #2980b9;
+}
+
+/* Suggestions dropdown - FIXED POSITIONING */
+.search-suggestions {
+    position: absolute;
+    top: 100%; /* Position directly below the search container */
+    left: 0;
+    right: 0;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-top: none; /* Remove top border since it connects to search box */
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    max-height: 300px;
+    overflow-y: auto;
+    z-index: 2000; /* Higher z-index to appear above navbar */
+    /* These properties ensure it doesn't affect navbar layout */
+    transform: translateZ(0); /* Create new stacking context */
+    will-change: transform; /* Optimize for animations */
+}
+
+.search-suggestions li {
+    padding: 10px 15px;
+    cursor: pointer;
+    color: #333;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.search-suggestions li:last-child {
+    border-bottom: none;
+}
+
+.search-suggestions li:hover {
+    background-color: #f5f5f5;
+}
+/* Add these styles to your Search.css */
+
+.search-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.clear-button {
+    position: absolute;
+    right: 35px;
+    background: none;
+    border: none;
+    color: #ddd7d7;
+    cursor: pointer;
+    padding: 0px;
+    z-index: 1;
+}
+
+.clear-button:hover {
+    color: #333;
+}
+#search-button{
+    padding: 12px;
+    background-color: #007bff;
+}
+.search-suggestions {
+     position: absolute;
+    top: 103%;
+    left: 0;
+    right: 0;
+    width: 30vw;
+    background: white;
+    border: 1px solid #ddd;
+    border-top: none;
+    max-height: 225px;
+    overflow-y: auto;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.search-suggestions li {
+    padding: 10px;
+    cursor: pointer;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.search-suggestions li:hover {
+    background-color: #f5f5f5;
+}
+
+.search-suggestions li:last-child {
+    border-bottom: none;
+}
+
+.suggestion-title {
+    font-weight: 500;
+    color: #333;
+}
+
+.suggestion-category {
+    font-size: 0.8em;
+    color: #666;
+    background: #f0f0f0;
+    padding: 2px 6px;
+    border-radius: 12px;
+}
+
+.no-suggestions {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #ddd;
+    border-top: none;
+    padding: 15px;
+    text-align: center;
+    color: #666;
+    font-style: italic;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Add these styles to your category.css */
+

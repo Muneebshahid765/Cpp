@@ -1,0 +1,120 @@
+/* --- Global Styles & Resets --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.body-container {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f0f2f5; /* A light grey background */
+    color: #333;
+    display: flex;
+    justify-content: center; /* Horizontally center the content */
+    align-items: center;     /* Vertically center the content */
+    min-height: 100vh;       /* Make the body at least the full height of the viewport */
+}
+
+/* --- Sign-in Container --- */
+.signin-container {
+    width: 90%;
+    max-width: 400px; /* The form will not grow larger than 400px */
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.signin-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* --- Form Styles --- */
+.signin-form h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #1a1a1a;
+    font-weight: 700;
+}
+
+.signin-form .subtitle {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+/* --- Form Groups (Label + Input) --- */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block; /* Makes the label take its own line */
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Style for when an input is focused (clicked on) */
+.form-group input:focus {
+    outline: none; /* Removes the default browser outline */
+    border-color: #007bff; /* Highlights the border in blue */
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); /* Adds a subtle glow */
+}
+
+/* Placeholder text style */
+.form-group input::placeholder {
+    color: #aaa;
+}
+
+/* --- Button Styles --- */
+button {
+    /* width: 100%; */
+    /* padding: 15px; */
+    background-color: #007bff; /* A nice blue color */
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #0056b3; /* A darker blue on hover */
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0); /* Simulates button press */
+}
+
+/* --- Footer Link --- */
+.form-footer {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+    color: #666;
+}
+
+.form-footer a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.form-footer a:hover {
+    text-decoration: underline;
+}
